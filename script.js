@@ -1,0 +1,1 @@
+/* TODO: Copiar aqui o JS completo fornecido anteriormente */
